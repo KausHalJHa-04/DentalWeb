@@ -1,0 +1,233 @@
+.appointment-section {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background decoration */
+.appointment-section::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+
+.appointment-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Left Content */
+.appointment-content .section-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: white;
+  text-align: left;
+}
+
+.appointment-content .section-subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 40px;
+  line-height: 1.6;
+  color: #dbeafe;
+}
+
+.contact-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+  transition: 0.3s;
+}
+
+.highlight-item:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateX(10px);
+}
+
+.highlight-item .icon {
+  font-size: 2rem;
+}
+
+.highlight-item h4 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.highlight-item p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Right Form */
+.form-wrapper {
+  position: relative;
+}
+
+.appointment-form {
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+  color: #1e293b;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.appointment-form h3 {
+  font-size: 1.8rem;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.input-group {
+  position: relative;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+  width: 100%;
+  padding: 15px 15px 15px 45px; /* Space for icon */
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+  background: #f8fafc;
+  font-family: inherit;
+}
+
+.input-group textarea {
+  padding: 15px;
+  resize: none;
+}
+
+.row-group {
+  display: flex;
+  gap: 15px;
+}
+
+.row-group .input-group {
+  flex: 1;
+}
+
+.row-group input,
+.row-group select {
+  padding-left: 15px;
+}
+
+.input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  opacity: 0.6;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+  border-color: #2563eb;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.btn-submit {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 16px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.btn-submit:hover {
+  background: #1e40af;
+  transform: translateY(-2px);
+}
+
+.btn-submit:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.success-msg {
+  color: #16a34a;
+  text-align: center;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.error-msg {
+  color: #dc2626;
+  text-align: center;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .appointment-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .appointment-content {
+    text-align: center;
+  }
+
+  .appointment-content .section-title {
+    text-align: center;
+  }
+
+  .highlight-item {
+    justify-content: center;
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .appointment-section {
+    padding: 60px 20px;
+  }
+
+  .appointment-content .section-title {
+    font-size: 2.2rem;
+  }
+
+  .appointment-form {
+    padding: 25px;
+  }
+
+  .row-group {
+    flex-direction: column;
+  }
+}
